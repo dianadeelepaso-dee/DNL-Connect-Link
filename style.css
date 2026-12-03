@@ -847,3 +847,31 @@ nav .dropdown-menu a:hover {
     background: #d4af37;
     color: #111;
 }
+
+
+/* =================================
+   DNL NAVIGATION TEXT VISIBILITY
+================================= */
+
+/* Main navigation links */
+.navbar nav > a,
+.navbar .nav-links > li > a {
+    color: #ffffff !important;
+}
+
+/* Navigation hover effect */
+.navbar nav > a:hover,
+.navbar .nav-links > li > a:hover {
+    color: #d4af37 !important;
+}
+
+/* Projects dropdown links */
+.navbar .dropdown-menu a {
+    color: #ffffff !important;
+}
+
+/* Dropdown hover effect */
+.navbar .dropdown-menu a:hover {
+    background: #d4af37;
+    color: #111111 !important;
+}
