@@ -1,4 +1,4 @@
-```css
+css
 * {
     margin: 0;
     padding: 0;
@@ -808,4 +808,41 @@ img {
     }
 
 }
+/* PROJECTS HOVER DROPDOWN */
 
+.nav-links .dropdown {
+    position: relative;
+}
+
+.nav-links .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    background: #111;
+    padding: 10px 0;
+    list-style: none;
+    border-top: 3px solid #d4af37;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.nav-links .dropdown:hover > .dropdown-menu,
+.nav-links .dropdown:focus-within > .dropdown-menu {
+    display: block;
+}
+
+.nav-links .dropdown-menu li a {
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links .dropdown-menu li a:hover {
+    background: #d4af37;
+    color: #111;
+}
