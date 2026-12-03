@@ -34,3 +34,24 @@ if (whatsappForm) {
         window.open(whatsappURL, "_blank");
     });
 }
+
+// MOBILE HAMBURGER NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.querySelector(".navbar");
+
+if (menuToggle && navbar) {
+    menuToggle.addEventListener("click", function() {
+        navbar.classList.toggle("nav-open");
+
+        const isOpen = navbar.classList.contains("nav-open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+}
