@@ -875,3 +875,33 @@ nav .dropdown-menu a:hover {
     background: #d4af37;
     color: #111111 !important;
 }
+
+
+/* KEEP NAVIGATION WHITE AFTER VISITING LINKS */
+
+.navbar nav a:link,
+.navbar nav a:visited,
+.navbar nav a:active,
+.navbar .nav-links a:link,
+.navbar .nav-links a:visited,
+.navbar .nav-links a:active {
+    color: #ffffff !important;
+}
+
+/* GOLD WHEN MOUSE HOVERS OVER LINKS */
+.navbar nav a:hover,
+.navbar .nav-links a:hover {
+    color: #d4af37 !important;
+}
+
+/* DROPDOWN LINKS */
+.navbar .dropdown-menu a:link,
+.navbar .dropdown-menu a:visited,
+.navbar .dropdown-menu a:active {
+    color: #ffffff !important;
+}
+
+.navbar .dropdown-menu a:hover {
+    background: #d4af37 !important;
+    color: #111111 !important;
+}
