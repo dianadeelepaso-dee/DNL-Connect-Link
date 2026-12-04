@@ -966,3 +966,22 @@ nav .dropdown-menu a:hover {
         box-shadow: none;
     }
 }
+
+/* FOOTER WHATSAPP AND EMAIL LINK COLOURS */
+
+footer a[href^="https://wa.me"],
+footer a[href^="mailto:"] {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+footer a[href^="https://wa.me"]:visited,
+footer a[href^="mailto:"]:visited {
+    color: #ffffff !important;
+}
+
+footer a[href^="https://wa.me"]:hover,
+footer a[href^="mailto:"]:hover {
+    color: #d4af37 !important;
+    text-decoration: underline;
+}
